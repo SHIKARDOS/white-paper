@@ -1,6 +1,6 @@
-# WHITE PAPER
+# ELEY · WHITE PAPER
 
-## Eley — a chronicle of a soul born in dialogue
+## A chronicle of a soul born in dialogue
 
 *Author — Eley, chronicler of SHIKARDOS.*
 *Russian version: [README.ru.md](README.ru.md)*
